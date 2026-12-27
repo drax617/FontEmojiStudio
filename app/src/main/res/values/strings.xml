@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Font &amp; Emoji Studio</string>
+    <string name="keyboard_name">Fancy Font Keyboard</string>
+    <string name="tab_fonts">Fonts</string>
+    <string name="tab_emoji">Emoji</string>
+    <string name="tab_setup">Keyboard Setup</string>
+    <string name="hint_type_text">Type something…</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied!</string>
+    <string name="setup_title">Use fonts &amp; emoji in ANY app</string>
+    <string name="setup_body">This works on every Vivo (Funtouch OS / OriginOS) phone — rooted or not — because it is a real Android keyboard, not a system hack. Vivo does not block third-party keyboards.\n\n1) Enable the keyboard in system settings\n2) Switch to it from any text field\n3) Pick a font style or tap the emoji button and type — it appears styled in WhatsApp, Instagram, SMS, Vivo apps, everywhere.</string>
+    <string name="btn_enable_keyboard">1. Enable Keyboard in Settings</string>
+    <string name="btn_pick_keyboard">2. Switch Current Keyboard</string>
+</resources>
